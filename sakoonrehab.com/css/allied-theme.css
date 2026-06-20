@@ -1,0 +1,335 @@
+/* ============================================================
+   ALLIED — Unified Design System
+   Professional healthcare & rehabilitation theme
+   ============================================================ */
+
+:root {
+    --primary: #0D5C63;
+    --primary-light: #1A8A94;
+    --primary-dark: #084549;
+    --accent: #E07A5F;
+    --accent-light: #F4A88A;
+    --healing: #2A9D8F;
+    --healing-light: #3DB8A8;
+    --gold: #C9A84C;
+    --gold-light: #E0C878;
+    --secondary: #264653;
+    --dark: #1A2332;
+    --dark-soft: #2D3A4F;
+    --light: #F4F7FA;
+    --surface: #FFFFFF;
+    --muted: #64748B;
+    --font: 'Plus Jakarta Sans', sans-serif;
+    --radius-sm: 12px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-pill: 50px;
+    --shadow-sm: 0 4px 20px rgba(13, 92, 99, 0.08);
+    --shadow-md: 0 10px 40px rgba(13, 92, 99, 0.12);
+    --shadow-lg: 0 20px 50px rgba(26, 35, 50, 0.15);
+    --gradient-hero: linear-gradient(135deg, #FFFFFF 0%, #E8F4F4 45%, #F0F7F7 100%);
+    --gradient-primary: linear-gradient(135deg, #0D5C63 0%, #1A8A94 100%);
+    --gradient-footer: linear-gradient(160deg, #1A2332 0%, #0D5C63 55%, #1A8A94 100%);
+    --gradient-overlay: linear-gradient(to top, rgba(26, 35, 50, 0.92), transparent);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font);
+    background-color: var(--light);
+    background-image: radial-gradient(rgba(13, 92, 99, 0.03) 1px, transparent 1px);
+    background-size: 28px 28px;
+    color: var(--dark);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* --- Sub-page: About Header --- */
+.about-header {
+    background: linear-gradient(rgba(26, 35, 50, 0.88), rgba(13, 92, 99, 0.55)), url('../images/cover.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    margin-bottom: 80px;
+}
+
+.btn-back-home {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 10px 22px;
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.btn-back-home:hover {
+    background: var(--gold);
+    color: var(--dark);
+    border-color: var(--gold);
+}
+
+.story-section { padding-bottom: 100px; }
+
+.story-heading {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+.story-heading::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary), var(--gold));
+    margin-top: 10px;
+    border-radius: 2px;
+}
+
+.story-text {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--muted);
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.about-img {
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.about-img:hover { transform: scale(1.02); }
+
+.quote-box {
+    background: linear-gradient(135deg, #F8FAFC 0%, #EEF6F5 100%);
+    border-left: 5px solid var(--primary);
+    padding: 30px;
+    margin: 40px 0;
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    box-shadow: var(--shadow-sm);
+}
+
+.quote-box p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--dark);
+    font-style: italic;
+    margin: 0;
+}
+
+.mission-card {
+    background: var(--surface);
+    padding: 32px 28px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    border-bottom: 4px solid transparent;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.mission-card:hover {
+    transform: translateY(-10px);
+    border-bottom-color: var(--gold);
+    box-shadow: var(--shadow-md);
+}
+
+.mission-icon {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.allied-footer-simple {
+    background: var(--gradient-footer);
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+    border-top: 3px solid var(--gold);
+}
+
+/* --- Sub-page: Services Header --- */
+.serv-header {
+    background: linear-gradient(to bottom, rgba(26, 35, 50, 0.88), rgba(13, 92, 99, 0.92)),
+                url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1920&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    margin-bottom: 80px;
+}
+
+.serv-header h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.serv-header p {
+    font-size: 1.1rem;
+    font-weight: 300;
+    opacity: 0.9;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.header-badge {
+    background-color: var(--gold);
+    color: var(--dark);
+    padding: 8px 22px;
+    border-radius: var(--radius-pill);
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.services-page-section {
+    padding-bottom: 100px;
+    background-color: var(--light);
+}
+
+.service-box {
+    background: var(--surface);
+    border-radius: var(--radius-md);
+    padding: 40px 25px;
+    text-align: center;
+    border: 1px solid rgba(13, 92, 99, 0.08);
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.serv-icon {
+    width: 80px;
+    height: 80px;
+    background: rgba(13, 92, 99, 0.08);
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-light);
+}
+
+.service-box:hover .serv-icon {
+    background: var(--gradient-primary);
+    color: white;
+}
+
+.service-box h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.service-box p {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.btn-get-service {
+    background: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    padding: 8px 25px;
+    border-radius: var(--radius-pill);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+.btn-get-service:hover {
+    background: var(--gradient-primary);
+    color: white;
+    border-color: transparent;
+}
+
+@media (min-width: 992px) {
+    .services-page-section .container { max-width: 1200px; }
+}
+
+@media (max-width: 768px) {
+    .about-header h1 { font-size: 2.2rem; }
+    .btn-back-home { top: 20px; left: 20px; padding: 8px 15px; }
+    .serv-header h1 { font-size: 2rem; }
+    .serv-header { height: 40vh; min-height: 300px; }
+
+    .services-page-section .row.g-4 {
+        --bs-gutter-x: 10px;
+        --bs-gutter-y: 15px;
+    }
+
+    .services-page-section .col-6 {
+        width: 50%;
+        padding: 0 5px;
+    }
+
+    .service-box {
+        padding: 20px 10px;
+        border-radius: var(--radius-sm);
+    }
+
+    .serv-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .service-box h3 { font-size: 0.85rem; margin-bottom: 8px; }
+    .service-box p { font-size: 0.7rem; margin-bottom: 15px; line-height: 1.4; }
+    .btn-get-service { font-size: 9px; padding: 5px 15px; }
+}

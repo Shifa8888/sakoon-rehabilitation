@@ -1,0 +1,1971 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakoon Rehabilitation Center</title>
+    <link rel="icon" type="image/png" href="images/logoo.png">
+    <!-- Bootstrap CSS -->
+    <link href="../cdn.jsdelivr.net/npm/bootstrap%405.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- AOS Animation -->
+    <link href="../unpkg.com/aos%402.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/allied-theme.css">
+    <link rel="stylesheet" href="css/allied-polish.css">
+    <link rel="stylesheet" href="css/allied-layout.css">
+    <!-- Main CSS --> 
+</head>
+<style>
+    
+/* ========================
+   ALLIED THEME COLORS
+   ======================== */
+:root {
+    --primary: #0D5C63;
+    --primary-light: #1A8A94;
+    --accent: #E07A5F;
+    --healing: #2A9D8F;
+    --gold: #C9A84C;
+    --secondary: #264653;
+    --dark: #1A2332;
+    --light: #F4F7FA;
+    --surface: #FFFFFF;
+    --font: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    font-family: var(--font);
+    background-color: var(--light);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ========================
+   NAVBAR
+   ======================== */
+.custom-navbar {
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(14px);
+    padding: 15px 0;
+    box-shadow: 0 4px 24px rgba(13, 92, 99, 0.08);
+    border-bottom: 1px solid rgba(13, 92, 99, 0.06);
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+}
+
+.nav-link {
+    color: var(--dark);
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--primary);
+}
+
+.nav-link::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--primary), var(--gold));
+    transition: width 0.3s;
+    margin-top: 2px;
+}
+
+.nav-link:hover::after, .nav-link.active::after {
+    width: 100%;
+}
+
+.btn-sukoon {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(13, 92, 99, 0.25);
+}
+
+.btn-sukoon:hover {
+    background: var(--dark);
+    color: var(--gold-light, #E0C878);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(26, 35, 50, 0.3);
+}
+#book:hover{
+    color: var(--primary);
+}
+/* ========================
+   HERO SECTION (5-POINT ROTATION)
+   ======================== */
+.hero-section {
+    padding-top: 120px;
+    padding-bottom: 80px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #FFFFFF 0%, #E8F4F4 45%, #F0F7F7 100%);
+    overflow: hidden;
+    position: relative;
+}
+
+/* --- LEFT TEXT STYLING --- */
+.tagline {
+    color: var(--accent);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    background: rgba(224, 122, 95, 0.12);
+    padding: 5px 15px;
+    border-radius: 30px;
+    width: fit-content;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: var(--dark);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.highlight { color: var(--primary); position: relative; display: inline-block; }
+.highlight::after {
+    content: ''; position: absolute; bottom: 8px; left: 0; width: 100%; height: 12px;
+    background: rgba(42, 157, 143, 0.22); z-index: -1; border-radius: 5px;
+}
+
+.hero-text p { font-size: 1.1rem; color: #555; margin-bottom: 35px; max-width: 500px; line-height: 1.6; }
+
+/* Buttons */
+.hero-btns { display: flex; gap: 15px; }
+.btn-primary-hero {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: white; padding: 14px 35px; border-radius: 50px; font-weight: 600; text-decoration: none; transition: 0.3s; box-shadow: 0 10px 25px rgba(13, 92, 99, 0.3);
+}
+.btn-secondary-hero {
+    background: transparent; color: var(--dark); border: 2px solid var(--dark); padding: 12px 30px; border-radius: 50px; font-weight: 600; text-decoration: none; transition: 0.3s; display: flex; align-items: center; gap: 8px;
+}
+.btn-primary-hero:hover { background: var(--dark); transform: translateY(-3px); color: white; }
+.btn-secondary-hero:hover { background: var(--dark); color: white; }
+
+/* Badges */
+.trust-badges { display: flex; align-items: center; gap: 30px; }
+.badge-item { display: flex; align-items: center; gap: 15px; }
+.badge-item i { font-size: 2rem; color: var(--healing); }
+.badge-item h5 { font-size: 1rem; font-weight: 700; margin: 0; color: var(--dark); }
+.badge-item small { font-size: 0.85rem; color: #666; }
+.divider { width: 1px; height: 40px; background: #ccc; }
+
+
+/* ========================
+   RIGHT SIDE: 5-POINT ROTATION
+   ======================== */
+.hero-visual {
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Watermark */
+.watermark-bg {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    opacity: 0.05;
+    pointer-events: none;
+}
+.watermark-bg img { width: 450px; height: auto; filter: grayscale(100%); }
+
+/* Orbit Container */
+.orbit-container {
+    position: relative;
+    width: 450px;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+
+/* Center Hub (Image) */
+.center-hub {
+    position: absolute;
+    width: 100px; height: 100px;
+    background: none;
+    border-radius: 50%;
+    display: flex; justify-content: center; align-items: center;
+    z-index: 5; 
+    box-shadow: 0 0 30px rgba(13, 92, 99, 0.25);
+    padding: 5px; /* Padding taake image border se door rahay */
+    overflow: hidden;
+}
+
+.hub-img { width: 100%; height: 100%; object-fit: contain; display: block; border-radius: 50%; }
+
+/* Track */
+.orbit-track {
+    position: absolute;
+    width: 100%; height: 100%;
+    border-radius: 50%; 
+    animation: rotateCircle 30s linear infinite;
+}
+
+/* Items */
+.orbit-item {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 120px;
+    transform: translate(-50%, -50%); /* Center on point */
+    animation: counterRotate 30s linear infinite;
+}
+
+/* --- PERFECT PENTAGON POSITIONS (5 POINTS) --- */
+/* 1. Top (0 deg) */
+.item-1 { top: 0%; left: 50%; }
+
+/* 2. Top Right (72 deg) */
+.item-2 { top: 35%; left: 98%; }
+
+/* 3. Bottom Right (144 deg) */
+.item-3 { top: 90%; left: 80%; }
+
+/* 4. Bottom Left (216 deg) */
+.item-4 { top: 90%; left: 20%; }
+
+/* 5. Top Left (288 deg) */
+.item-5 { top: 35%; left: 2%; }
+
+
+/* Icons */
+.icon-circle {
+    width: 55px; height: 55px;
+    background: none;
+    border: 2px solid var(--primary);
+    border-radius: 50%;
+    display: flex; justify-content: center; align-items: center;
+    color: var(--primary);
+    font-size: 22px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 5px;
+    transition: 0.3s;
+}
+
+.orbit-item span {
+    font-size: 12px; font-weight: 700; color: var(--dark);
+    background: rgba(255, 255, 255, 0.95);
+    padding: 4px 10px; border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border: 1px solid #eee; white-space: nowrap;
+}
+
+/* Hover Logic */
+.orbit-container:hover .orbit-track,
+.orbit-container:hover .orbit-item { animation-play-state: paused; }
+
+.orbit-item:hover .icon-circle {
+    background: var(--healing); /* Green Hover */
+    color: white; border-color: var(--healing); transform: scale(1.1);
+}
+
+/* Animation Keyframes */
+@keyframes rotateCircle { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes counterRotate { from { transform: translate(-50%, -50%) rotate(0deg); } to { transform: translate(-50%, -50%) rotate(-360deg); } }
+
+/* ========================
+   MOBILE RESPONSIVE
+   ======================== */
+@media (max-width: 991px) {
+    .hero-section { padding-top: 100px; text-align: center; height: auto; }
+    .hero-row { flex-direction: column; }
+    .hero-text h1 { font-size: 2.5rem; }
+    .tagline { margin: 0 auto 20px; }
+    .hero-btns, .trust-badges { justify-content: center; }
+    
+    .hero-visual { height: 400px; margin-top: 50px; width: 100%; overflow: hidden; }
+    
+    .orbit-container { width: 290px; height: 290px; }
+    .watermark-bg img { width: 260px; }
+    .center-hub { width: 80px; height: 80px; }
+    
+    .icon-circle { width: 40px; height: 40px; font-size: 16px; }
+    .orbit-item span { font-size: 10px; padding: 2px 6px; }
+    
+    /* Mobile Positions (Adjusted for smaller circle) */
+    .item-1 { top: -15px; left: 50%; }
+    .item-2 { top: 30%; left: 95%; }
+    .item-3 { top: 90%; left: 80%; }
+    .item-4 { top: 90%; left: 20%; }
+    .item-5 { top: 30%; left: 5%; }
+}
+</style>
+<style>
+    /* ========================
+   WHATSAPP FLOATING BUTTON
+   ======================== */
+.whatsapp-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background-color: #38c01dff; /* WhatsApp Official Green */
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 32px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    z-index: 9999; /* Sabse upar rahega */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    animation: pulse-green 2s infinite; /* Dhadkan effect */
+}
+
+.whatsapp-btn:hover {
+    background-color: #1da851; /* Thoda dark green hover pe */
+    transform: scale(1.1); /* Thoda bada hoga */
+    color: white;
+}
+
+/* Animation Keyframes */
+@keyframes pulse-green {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* Mobile ke liye thoda adjustment (Optional) */
+@media (max-width: 576px) {
+    .whatsapp-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 26px;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+</style>
+<!--drugssssssssss-->
+<style>
+    /* ========================
+   DRUG AWARENESS (HYBRID: Expand & Flip)
+   ======================== */
+.drug-awareness-section {
+    padding: 0 0 80px 0;
+    background-color: var(--light);
+}
+
+/* -----------------------------
+   DESKTOP STYLES (HOVER EXPAND)
+   ----------------------------- */
+@media (min-width: 992px) {
+    
+    /* Rows Container */
+    .drugs-row {
+        display: flex;
+        width: 95%;
+        max-width: 1400px;
+        margin: 0 auto;
+        gap: 10px;
+        justify-content: center;
+        height: 250px; /* Fixed Height */
+    }
+
+    /* Card styling */
+    .drug-card {
+        flex: 1; /* Sab barabar */
+        border-radius: 15px;
+        cursor: pointer;
+        position: relative;
+        transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+        overflow: hidden;
+    }
+
+    .card-inner { width: 100%; height: 100%; }
+    
+    .card-front {
+        width: 100%; height: 100%;
+        background-size: cover;
+        background-position: center;
+        position: absolute;
+        z-index: 2;
+    }
+
+    /* --- HOVER EXPAND --- */
+    .drug-card:hover {
+        flex: 3; /* Hover pe chora ho jaye */
+        z-index: 10;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    /* Heading Animation */
+    .card-front h3 {
+        position: absolute;
+        bottom: 20px; left: 20px;
+        color: white; font-size: 1.2rem; text-transform: uppercase;
+        z-index: 2; font-weight: 800;
+        transition: 0.4s;
+    }
+
+    .drug-card:hover .card-front h3 {
+        bottom: auto; top: 20px; font-size: 2rem; color: var(--accent);
+    }
+
+    /* Back Content (Hidden initially) */
+    .card-back {
+        position: absolute;
+        bottom: 20px; left: 20px;
+        opacity: 0;
+        transition: 0.5s ease;
+        z-index: 3;
+        color: rgb(255, 255, 255);
+        pointer-events: none;
+    }
+
+    .drug-card:hover .card-back {
+        opacity: 1;
+        pointer-events: auto;
+    }
+    
+    /* Overlay */
+    .drug-overlay {
+        position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+        background: linear-gradient(to top, rgba(26, 35, 50, 0.95), transparent);
+    }
+    
+    /* Desktop par Back side k elements ko adjust karna */
+    .card-back h3 { display: none; } /* Front wala heading kafi hai */
+}
+
+/* -----------------------------
+   MOBILE STYLES (GRID & FLIP)
+   ----------------------------- */
+@media (max-width: 991px) {
+    /* Dono Rows ko Grid bana do */
+    .drugs-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* 2 Cards per line */
+        gap: 15px;
+        padding: 0 15px;
+        margin-bottom: 15px;
+    }
+
+    /* 3D Flip Setup */
+    .drug-card {
+        background-color: transparent;
+        height: 220px;
+        perspective: 1000px;
+        cursor: pointer;
+    }
+
+    .card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        transition: transform 0.6s;
+        transform-style: preserve-3d;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        border-radius: 15px;
+    }
+
+    /* Flip Class (JS se add hogi) */
+    .drug-card.flipped .card-inner {
+        transform: rotateY(180deg);
+    }
+
+    /* Front & Back Faces */
+    .card-front, .card-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden; /* Peeche wala hissa chup jaye */
+        border-radius: 15px;
+        overflow: hidden;
+    }
+
+    /* Front Side (Image) */
+    .card-front {
+        background-color: #bbb;
+        background-size: cover;
+        background-position: center;
+        color: white;
+    }
+
+    .card-front h3 {
+        position: absolute;
+        bottom: 10px; left: 0; right: 0;
+        font-size: 1rem;
+        background: rgba(13, 92, 99, 0.85);
+        padding: 5px;
+        margin: 0;
+        text-transform: uppercase;
+    }
+
+    /* Back Side (Info - Rotated) */
+    .card-back {
+        background-color: var(--secondary);
+        color: white;
+        transform: rotateY(180deg); /* Pehle se ulta rakho */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .card-back h3 {
+        font-size: 1.1rem;
+        color: var(--accent);
+        margin-bottom: 5px;
+        display: block; /* Mobile pe dikhana hai */
+    }
+
+    .card-back .impact { font-size: 0.8rem; margin-bottom: 8px; }
+
+    .card-back ul { list-style: none; padding: 0; text-align: left; }
+
+    .card-back li {
+        font-size: 0.75rem; 
+        margin-bottom: 4px;
+        display: flex; align-items: center; gap: 5px;
+    }
+    
+    .card-back i { color: var(--accent); font-size: 0.9rem; }
+    
+    .drug-overlay { display: none; } /* Mobile flip pe overlay nahi chahiye */
+}
+</style>
+<!--impactttttt-->
+<style>
+    /* ========================
+   IMPACT SECTION (ROTATING CIRCLES)
+   ======================== */
+.impact-section {
+    padding: 80px 0;
+    background-color: var(--light);
+}
+
+.section-subtitle {
+    color: var(--primary);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 13px;
+    display: block;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+.section-subtitle::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: var(--gold);
+    border-radius: 50%;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary), var(--gold));
+    margin-top: 12px;
+    border-radius: 2px;
+}
+
+.section-desc {
+    font-size: 1rem;
+    color: #666;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+/* --- CIRCLE WRAPPER --- */
+.impact-circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.circle-wrapper {
+    position: relative;
+    width: 140px;
+    height: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- ROTATING RING (Ghoomne wala hissa) --- */
+.spinning-ring {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 4px solid transparent;
+    border-top-color: var(--primary); /* Blue */
+    border-right-color: var(--healing); /* Green */
+    border-bottom-color: var(--accent); /* Red */
+    border-left-color: var(--primary);
+    animation: spin 2s linear infinite; /* Ghoomne ki speed */
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Rotation Animation */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Inner Content (Static) */
+.circle-content {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+}
+
+.counter-value {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--dark);
+    margin: 0;
+}
+
+.circle-content span {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--accent); /* Red Plus */
+    margin-left: 2px;
+}
+
+.impact-circle p {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .impact-section {
+        text-align: center;
+        padding: 50px 0;
+    }
+
+    .section-desc { margin: 0 auto 30px; }
+
+    .circle-wrapper {
+        width: 110px;
+        height: 110px;
+    }
+    
+    .circle-content {
+        width: 95px;
+        height: 95px;
+    }
+
+    .counter-value { font-size: 1.8rem; }
+}
+</style>
+<!--LIFeeeeeeeeee-->
+<style>
+/* ========================
+   LIFE AT SUKOON SECTION
+   ======================== */
+.life-at-sukoon-section {
+    padding: 80px 0;
+    background-color: var(--surface);
+}
+
+/* --- CARD STYLING --- */
+.life-card {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 250px;
+    cursor: pointer;
+    box-shadow: 0 8px 30px rgba(13, 92, 99, 0.12);
+    border: 1px solid rgba(13, 92, 99, 0.06);
+}
+
+.life-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Hover Effect: Zoom Image */
+.life-card:hover .life-img {
+    transform: scale(1.1);
+}
+
+/* --- OVERLAY STYLING (Green & Blue Theme) --- */
+.life-overlay {
+    position: absolute;
+    bottom: -100%; /* Initially Hidden below */
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Green to Transparent Gradient */
+    background: linear-gradient(to top, rgba(13, 92, 99, 0.95) 20%, rgba(42, 157, 143, 0.75) 60%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+    transition: bottom 0.4s ease-in-out;
+}
+
+/* Hover Effect: Show Overlay */
+.life-card:hover .life-overlay {
+    bottom: 0;
+}
+
+.life-overlay h4 {
+    color: #fff; /* White Heading */
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+    text-transform: uppercase;
+}
+
+.life-overlay p {
+    color: #eee; /* Light Text */
+    font-size: 0.85rem;
+    margin: 0;
+    font-weight: 300;
+}
+
+/* Button */
+.btn-sukoon {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: white;
+    padding: 10px 30px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-sukoon:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+}
+
+/* ========================
+   MOBILE RESPONSIVE
+   ======================== */
+@media (max-width: 991px) {
+    /* Mobile Grid: 2 Cards Side-by-Side */
+    .life-card {
+        height: 200px; /* Height kam taake fit aye */
+    }
+    
+    .life-overlay h4 {
+        font-size: 0.9rem;
+    }
+    
+    .life-overlay p {
+        font-size: 0.75rem;
+    }
+}
+</style>
+<!--CEoooooooo-->
+<style>
+    /* ========================
+   CEO SECTION (Right Pic, Left Text)
+   ======================== */
+.ceo-section {
+    padding: 100px 0;
+    background-color: #fff;
+    overflow: hidden;
+}
+
+/* --- TEXT CONTENT --- */
+.ceo-content {
+    padding-right: 30px;
+}
+
+/* Quote Style */
+.quote-box {
+    position: relative;
+    padding-left: 30px;
+    border-left: 4px solid var(--gold);
+}
+
+.quote-icon {
+    font-size: 30px;
+    color: var(--accent); /* Red Quote */
+    margin-bottom: 15px;
+    display: block;
+    opacity: 0.8;
+}
+
+.ceo-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    font-style: italic;
+}
+
+/* Signature Area */
+.ceo-name {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.ceo-role {
+    font-size: 1rem;
+    color: var(--primary);
+    font-weight: 600;
+    text-transform: uppercase;
+    display: block;
+}
+
+.social-link {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.social-link:hover { color: var(--primary); }
+
+/* --- IMAGE STYLING --- */
+.ceo-img-wrapper {
+    position: relative;
+    display: inline-block;
+    z-index: 2;
+}
+
+.ceo-img {
+    width: 100%;
+    max-width: 300px; /* Image bohot bari na ho */
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    position: relative;
+    z-index: 2;
+    border: 8px solid white;
+}
+
+/* Background Shape behind Image */
+.shape-bg {
+    position: absolute;
+    top: -30px;
+    right: -30px;
+    width: 100%;
+    height: 100%;
+    border: 4px solid var(--primary-light);
+    border-radius: 20px;
+    z-index: 1;
+    opacity: 0.3;
+}
+
+/* ========================
+   MOBILE RESPONSIVE
+   ======================== */
+@media (max-width: 991px) {
+    .ceo-section {
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .ceo-content {
+        padding-right: 0;
+        margin-bottom: 40px;
+    }
+
+    /* Quote Center on Mobile */
+    .quote-box {
+        padding-left: 0;
+        border-left: none;
+        border-top: 3px solid var(--primary);
+        padding-top: 20px;
+    }
+
+    .ceo-img {
+        max-width: 300px; /* Mobile pe choti image */
+    }
+
+    .shape-bg {
+        top: 15px;
+        right: -10px;
+        left: 10px;
+    }
+}
+</style>
+<!--viedooooooo-->
+<style>
+    
+
+/* ========================
+   SCROLL VIDEO ANIMATION
+   ======================== */
+.video-scroll-section {
+    /* Section ki height bohot lambi rakhi hai taake scroll karne ka time mile */
+    height: 300vh; 
+    position: relative;
+    background-color: var(--light); /* Cream BG */
+}
+
+/* Sticky Container (Jo screen par ruka rahega) */
+.sticky-wrapper {
+    position: sticky;
+    top: 0;
+    height: 100vh; /* Full screen height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Main Content Container */
+.content-container {
+    width: 90%;
+    max-width: 1200px;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: all 0.8s ease-in-out; /* Smooth Movement */
+}
+
+/* --- VIDEO BOX --- */
+.video-box {
+    width: 100%;
+    height: 100%;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(13, 92, 99, 0.2);
+    position: relative;
+    z-index: 2;
+    transition: all 0.8s cubic-bezier(0.25, 1, 0.5, 1); 
+}
+
+.main-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* --- TEXT BOX (Hidden Initially) --- */
+.text-box {
+    width: 0%; 
+    opacity: 0;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    transition: all 0.8s ease-in-out;
+    white-space: nowrap; 
+}
+
+.sub-heading {
+    color: var(--primary);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.text-box h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.text-box p {
+    color: #555;
+    margin-bottom: 20px;
+    white-space: normal; 
+    line-height: 1.6;
+}
+
+.features-list .f-item {
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.features-list i {
+    color: var(--primary);
+    margin-right: 10px;
+}
+
+
+/* --- ANIMATION ACTIVE STATE (JS add karega) --- */
+.video-scroll-section.active .video-box {
+    width: 50%; /* Video आधी ho jaye */
+    transform: translateX(0);
+}
+
+.video-scroll-section.active .text-box {
+    width: 50%; 
+    opacity: 1;
+    padding-left: 50px; 
+}
+
+
+/* ========================
+   MOBILE RESPONSIVE (Disable Animation)
+   ======================== */
+@media (max-width: 991px) {
+    .video-scroll-section {
+        height: auto; 
+        padding: 50px 0;
+    }
+
+    .sticky-wrapper {
+        position: relative;
+        height: auto;
+        top: auto;
+    }
+
+    .content-container {
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    /* Mobile pe seedha dikhao */
+    .video-box {
+        width: 100% !important;
+        height: 300px;
+        margin-bottom: 30px;
+    }
+
+    .text-box {
+        width: 100% !important;
+        opacity: 1 !important;
+        padding-left: 0 !important;
+        white-space: normal;
+    }
+}
+</style>
+<!--footerrrrr-->
+<style> 
+.footer-section {
+    background: linear-gradient(160deg, #1A2332 0%, #0D5C63 55%, #1A8A94 100%);
+    padding: 80px 0 30px;
+    color: white;
+    font-family: var(--font);
+    position: relative;
+    border-top: 4px solid #C9A84C;
+}
+
+/* --- LOGO --- */
+.footer-logo img {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+    filter: brightness(0) invert(1); 
+    margin-bottom: 15px;
+}
+
+/* --- TEXT --- */
+.text-white-50 {
+    color: rgba(255, 255, 255, 0.7) !important;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* --- HEADINGS --- */
+h5.text-white {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 25px !important;
+}
+
+h5.text-white::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 40px;
+    height: 3px;
+    background-color: var(--gold);
+    border-radius: 2px;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+    display: inline-block;
+}
+
+/* Hover Effect */
+.footer-links a:hover {
+    color: #fff;
+    transform: translateX(5px); 
+    color: var(--gold-light, #E0C878);
+}
+
+/* --- CONTACT INFO --- */
+.contact-info li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.contact-info i {
+    margin-top: 5px;
+    color: var(--healing-light, #3DB8A8);
+    font-size: 1.1rem;
+}
+
+/* --- SOCIAL ICONS --- */
+.social-links a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 1.2rem;
+}
+
+.social-links a:hover {
+    background-color: var(--accent);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(224, 122, 95, 0.35);
+}
+
+/* --- MAP STYLING --- */
+.footer-map iframe {
+    border: 4px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.footer-map iframe:hover {
+    border-color: var(--gold) !important;
+}
+
+/* --- COPYRIGHT BAR --- */
+.border-top {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.text-primary {
+    color: var(--gold) !important;
+    font-weight: 700;
+}
+
+/* ========================
+   MOBILE RESPONSIVE
+   ======================== */
+@media (max-width: 768px) {
+    .footer-section {
+        padding: 60px 0 20px;
+        text-align: center; /* Mobile pe sab center */
+    }
+
+    /* Headings Center */
+    h5.text-white::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    /* Contact Info Center */
+    .contact-info li {
+        justify-content: center;
+    }
+
+    /* Social Icons Center */
+    .social-links {
+        justify-content: center;
+        display: flex;
+        gap: 15px;
+    }
+    
+    /* Bottom Bar Stack */
+    .col-md-6.text-md-end {
+        text-align: center !important;
+        margin-top: 15px;
+    }
+}
+</style>
+<body class="allied-page">
+    
+    <div class="allied-nav-wrapper">
+    <nav class="navbar custom-navbar navbar-expand-lg">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand logo-wrapper" href="#">
+                <img src="images/logoo.png" alt="Sukoon Logo" class="logo-img">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sukoonMenu">
+                <span class="fa-solid fa-bars-staggered" style="color: var(--primary);"></span>
+            </button>
+
+            <!-- Links -->
+            <div class="collapse navbar-collapse justify-content-end" id="sukoonMenu">
+                <ul class="navbar-nav gap-4 align-items-center">
+                    <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="components/about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="components/services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="#doctors" class="nav-link">Our Team</a></li>
+                    <li class="nav-item" id="book">
+                        <a href="#contact" class="btn-sukoon">Book Appointment</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    </div>
+
+    <!-- HERO SECTION -->
+<header class="hero-section">
+    <div class="container h-100">
+        <div class="row h-100 align-items-center hero-row">
+            
+            <!-- LEFT SIDE: TEXT CONTENT -->
+            <div class="col-lg-6 hero-text" data-aos="fade-right">
+                <div class="allied-hero-card">
+                <span class="tagline">
+                    <i class="fa-solid fa-heart-pulse"></i> SAKOON REHABILITATION
+                </span>
+                
+                <h1>A Journey to <br> <span class="highlight">Peace & Recovery</span> Starts Here</h1>
+                
+                <p>We provide world-class addiction treatment and psychiatric care in a safe, supportive environment. Reclaim your life with our expert team.</p>
+                
+                <div class="hero-btns">
+                    <a href="#contact" class="btn-primary-hero">Get Help Now <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                    <a href="#services" class="btn-secondary-hero"><i class="fa-solid fa-circle-play"></i> How We Work</a>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="trust-badges allied-hero-stats mt-4">
+                    <div class="badge-item">
+                        <i class="fa-solid fa-user-doctor"></i>
+                        <div>
+                            <h5>Expert Doctors</h5>
+                            <small>24/7 Available</small>
+                        </div>
+                    </div>
+                    <div class="badge-item">
+                        <i class="fa-solid fa-shield-heart"></i>
+                        <div>
+                            <h5>100% Private</h5>
+                            <small>Confidential Care</small>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE: 5-POINT ROTATION -->
+            <div class="col-lg-6 hero-visual position-relative" data-aos="fade-left">
+                <div class="allied-hero-visual-card">
+                <!-- Watermark Background -->
+                <div class="watermark-bg">
+                    <img src="images/logoo.png" alt="Watermark">
+                </div>
+
+                <!-- Rotation Container -->
+                <div class="orbit-container">
+                    
+                    <!-- Center Hub (Logo/Icon) -->
+                    <div class="center-hub">
+                        <img src="images/logoo.png" alt="Center Pic" class="hub-img">
+                    </div>
+
+                    <!-- Rotating Track -->
+                    <div class="orbit-track">
+                        
+                        <!-- 1. Detox (Top) -->
+                        <div class="orbit-item item-1">
+                            <div class="icon-circle"><i class="fa-solid fa-droplet-slash"></i></div>
+                            <span>Detoxification</span>
+                        </div>
+
+                        <!-- 2. Therapy (Top Right) -->
+                        <div class="orbit-item item-2">
+                            <div class="icon-circle"><i class="fa-solid fa-comments"></i></div>
+                            <span>Therapy Sessions</span>
+                        </div>
+
+                        <!-- 3. Rehab (Bottom Right) -->
+                        <div class="orbit-item item-3">
+                            <div class="icon-circle"><i class="fa-solid fa-person-walking-arrow-right"></i></div>
+                            <span>Rehabilitation</span>
+                        </div>
+
+                        <!-- 4. Aftercare (Bottom Left) -->
+                        <div class="orbit-item item-4">
+                            <div class="icon-circle"><i class="fa-solid fa-house-chimney-user"></i></div>
+                            <span>Aftercare Support</span>
+                        </div>
+
+                        <!-- 5. Psychiatry (Top Left) -->
+                        <div class="orbit-item item-5">
+                            <div class="icon-circle"><i class="fa-solid fa-brain"></i></div>
+                            <span>Psychiatry</span>
+                        </div>
+
+                    </div>
+                </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</header>
+<!-- Whatsapp Floating Button -->
+<a href="https://wa.me/923042403452" class="whatsapp-btn" target="_blank" title="Chat with us">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+    <!--drugsss-->
+<section class="drug-awareness-section allied-section-glow">
+    <div class="container-fluid px-0"> 
+        
+        <div class="text-center mb-5 mt-5 section-header-block" data-aos="fade-up">
+            <span class="section-subtitle">The Reality</span>
+            <h2 class="section-title">Know The Danger</h2> 
+        </div>
+
+        <!-- BENTO GRID (All Drug Cards) -->
+        <div class="drugs-bento-grid">
+
+        <!-- ROW 1 (Top 5 Drugs) -->
+        <div class="drugs-row">
+            
+            <!-- 1. Alcohol -->
+            <div class="drug-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <!-- FRONT -->
+                    <div class="card-front" style="background-image: url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&amp;w=800&amp;auto=format&amp;fit=crop');">
+                        <div class="drug-overlay"></div>
+                        <h3>Alcohol</h3>
+                    </div>
+                    <!-- BACK / EXPANDED CONTENT -->
+                    <div class="card-back">
+                        <h3>Alcohol</h3>
+                        <p class="impact"><strong>Impact:</strong> Organ Failure</p>
+                        <ul>
+                            <li><i class="fa-solid fa-flask"></i> Liver Cirrhosis</li>
+                            <li><i class="fa-solid fa-brain"></i> Brain Damage</li>
+                            <li><i class="fa-solid fa-bed-pulse"></i> Fatal Withdrawal</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Nicotine -->
+           
+
+            <!-- 3. Cannabis -->
+            <div class="drug-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front" style="background-image: url('https://images.unsplash.com/photo-1603909223429-69bb7101f420?q=80&amp;w=800&amp;auto=format&amp;fit=crop');">
+                        <div class="drug-overlay"></div>
+                        <h3>Cannabis</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3>Cannabis</h3>
+                        <p class="impact"><strong>Impact:</strong> Brain Fog</p>
+                        <ul>
+                            <li><i class="fa-solid fa-brain"></i> IQ Drop</li>
+                            <li><i class="fa-solid fa-ghost"></i> Psychosis Risk</li>
+                            <li><i class="fa-solid fa-couch"></i> Laziness Syndrome</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Opioids -->
+            <div class="drug-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front" style="background-image: url('https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&amp;w=800&amp;auto=format&amp;fit=crop');">
+                        <div class="drug-overlay"></div>
+                        <h3>Opioids</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3>Opioids</h3>
+                        <p class="impact"><strong>Impact:</strong> Coma / Death</p>
+                        <ul>
+                            <li><i class="fa-solid fa-lungs-virus"></i> Respiratory Failure</li>
+                            <li><i class="fa-solid fa-syringe"></i> High Overdose</li>
+                            <li><i class="fa-solid fa-virus"></i> HIV Risk</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Cocaine -->
+            <div class="drug-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front" style="background-image: url('images/coc.png');">
+                        <div class="drug-overlay"></div>
+                        <h3>Cocaine</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3>Cocaine</h3>
+                        <p class="impact"><strong>Impact:</strong> Heart Attack</p>
+                        <ul>
+                            <li><i class="fa-solid fa-heart-pulse"></i> Cardiac Arrest</li>
+                            <li><i class="fa-solid fa-wind"></i> Nasal Collapse</li>
+                            <li><i class="fa-solid fa-face-dizzy"></i> Extreme Paranoia</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ROW 2 (Bottom 5 Drugs) -->
+        <div class="drugs-row mt-2">
+            
+            <!-- 6. Meth -->
+            
+            <!-- 7. Benzos -->
+            <div class="drug-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front" style="background-image: url('https://images.unsplash.com/photo-1585435557343-3b092031a831?q=80&amp;w=800&amp;auto=format&amp;fit=crop');">
+                        <div class="drug-overlay"></div>
+                        <h3>Benzos</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3>Benzos</h3>
+                        <p class="impact"><strong>Impact:</strong> Blackouts</p>
+                        <ul>
+                            <li><i class="fa-solid fa-memory"></i> Memory Loss</li>
+                            <li><i class="fa-solid fa-bed"></i> Deadly Sedation</li>
+                            <li><i class="fa-solid fa-person-falling"></i> Loss of Control</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. MDMA -->
+            <div class="drug-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front" style="background-image: url('images/MDMA.png');">
+                        <div class="drug-overlay"></div>
+                        <h3>MDMA</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3>MDMA</h3>
+                        <p class="impact"><strong>Impact:</strong> Heatstroke</p>
+                        <ul>
+                            <li><i class="fa-solid fa-temperature-arrow-up"></i> Severe Fever</li>
+                            <li><i class="fa-solid fa-droplet-slash"></i> Kidney Failure</li>
+                            <li><i class="fa-solid fa-face-sad-tear"></i> Severe Depression</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <!-- 10. LSD -->
+            <div class="drug-card" onclick="flipCard(this)">
+                <div class="card-inner">
+                    <div class="card-front" style="background-image: url('https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&amp;w=800&amp;auto=format&amp;fit=crop');">
+                        <div class="drug-overlay"></div>
+                        <h3>LSD</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3>LSD</h3>
+                        <p class="impact"><strong>Impact:</strong> Hallucinations</p>
+                        <ul>
+                            <li><i class="fa-solid fa-eye"></i> Bad Trips</li>
+                            <li><i class="fa-solid fa-clock-rotate-left"></i> Flashbacks</li>
+                            <li><i class="fa-solid fa-person-falling-burst"></i> Delusional Accidents</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        </div>
+    </div>
+</section><!-- Mobile Flip Script -->
+<script>
+    function flipCard(card) {
+        // Sirf mobile screen (less than 992px) par flip chalega
+        if (window.innerWidth < 992) {
+            card.classList.toggle('flipped');
+        }
+    }
+</script>
+<!--impacttttttt-->  
+<section class="impact-section allied-section-glow" id="impact">
+    <div class="container">
+        <div class="row align-items-center gy-4">
+            
+            <!-- Left: Text -->
+            <div class="col-lg-6 text-center text-lg-start section-header-block" data-aos="fade-right">
+                <span class="section-subtitle">Our Impact</span>
+                <h2 class="section-title">Restoring Lives, One Step at a Time</h2>
+                <p class="section-desc mx-auto mx-lg-0">
+                    We have successfully treated hundreds of Clients, guiding them towards a drug-free and healthy life. Our success rate speaks for our dedication.
+                </p>
+            </div>
+
+            <!-- Right: Rotating Counters -->
+            <div class="col-lg-6" data-aos="fade-up">
+                <div class="row justify-content-center g-4 impact-stats-grid">
+                    
+                    <!-- Counter 1: Successful Cases -->
+                    <div class="col-6 col-sm-4">
+                        <div class="impact-circle">
+                            <div class="circle-wrapper">
+                                <div class="spinning-ring"></div> <!-- Ghoomne wala ring -->
+                                <div class="circle-content">
+                                    <h3 class="counter-value" data-target="200">0</h3>
+                                    <span>+</span>
+                                </div>
+                            </div>
+                            <p class="mt-3">Clients Treated</p>
+                        </div>
+                    </div>
+
+                    <!-- Counter 2: Recovered Patients -->
+                    <div class="col-6 col-sm-4">
+                        <div class="impact-circle">
+                            <div class="circle-wrapper">
+                                <div class="spinning-ring"></div>
+                                <div class="circle-content">
+                                    <h3 class="counter-value" data-target="58">0</h3>
+                                    <span>+</span>
+                                </div>
+                            </div>
+                            <p class="mt-3">Recovered Clients</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section> <!-- Counter Script -->
+<script>
+    // Jab user scroll kar k section par aye tab animation shuru ho
+    const counters = document.querySelectorAll('.counter-value');
+    const speed = 200; 
+
+    const animateCounters = () => {
+        counters.forEach(counter => {
+            const updateCount = () => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const inc = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + inc);
+                    setTimeout(updateCount, 20);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+            updateCount();
+        });
+    };
+
+    // Intersection Observer to trigger animation on scroll
+    let options = { threshold: 0.5 };
+    let observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                animateCounters();
+                observer.unobserve(entry.target);
+            }
+        });
+    }, options);
+
+    document.querySelectorAll('.impact-section').forEach(section => {
+        observer.observe(section);
+    });
+</script>
+<!--videoooooooooo-->
+<section class="video-scroll-section" id="video-scroll">
+    <div class="sticky-wrapper">
+            <div class="content-container">
+            
+            <div class="video-box">
+                <video autoplay muted loop playsinline class="main-video">
+                    <source src="images/VDO.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="text-box">
+                <span class="sub-heading">Our Mission</span>
+                <h2>Journey to Recovery</h2>
+                <p>At Sakoon Rehabilitation, we don't just heal bodies; we restore hope. Our comprehensive approach empowers individuals to overcome challenges and thrive, leading to a more fulfilling life.</p>
+                
+                <div class="features-list">
+                    <div class="f-item"><i class="fa-solid fa-check"></i> 24/7 Monitoring</div>
+                    <div class="f-item"><i class="fa-solid fa-check"></i> Expert Doctors</div>
+                    <div class="f-item"><i class="fa-solid fa-check"></i> Family Counseling</div>
+                </div> 
+            </div>
+
+        </div>
+    </div>
+</section><script>
+    // Scroll Video Animation Logic
+    window.addEventListener('scroll', function() {
+        const section = document.querySelector('.video-scroll-section');
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.offsetHeight;
+        const scrollPosition = window.scrollY;
+
+        // Jab user section ke 1/3 hissay tak scroll kar le
+        if (scrollPosition > sectionTop + (sectionHeight / 2.5)) {
+            section.classList.add('active');
+        } else {
+            section.classList.remove('active');
+        }
+    });
+</script>
+
+<!--lifeeeeeeeeee--> 
+<section class="life-at-sukoon-section allied-section-glow" id="life-at-sukoon">
+    <div class="container">
+        
+        <!-- Heading -->
+        <div class="text-center mb-5 section-header-block" data-aos="fade-up">
+            <span class="section-subtitle">Our Environment</span>
+            <h2 class="section-title">Life at Sakoon</h2> 
+        </div>
+
+        <div class="row g-3 justify-content-center life-bento-grid">
+            
+            <!-- --- INITIAL 4 VISIBLE IMAGES --- -->
+
+            <!-- 1. Hospital / Location -->
+            <div class="col-lg-3 col-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="life-card">
+                    <img src="images/ab1.jpg" alt="Hospital Location" class="life-img">
+                    <div class="life-overlay">
+                        <h4>Sakoon Campus</h4>
+                        <p>Peaceful Location</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Beds / Room -->
+            <div class="col-lg-3 col-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="life-card">
+                    <img src="images/beds.jpg" alt="Patient Beds" class="life-img">
+                    <div class="life-overlay">
+                        <h4>Luxury Rooms</h4>
+                        <p>Comfortable Stay</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Counter / Reception -->
+            <div class="col-lg-3 col-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="life-card">
+                    <img src="images/hall.jpg" alt="Reception" class="life-img">
+                    <div class="life-overlay">
+                        <h4>Interior View</h4>
+                        <p>24/7 Assistance</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Deal with Patient -->
+            <div class="col-lg-3 col-6" data-aos="fade-up" data-aos-delay="400">
+                <div class="life-card">
+                    <img src="images/str.jpg" alt="Patient Care" class="life-img">
+                    <div class="life-overlay">
+                        <h4>Patient Care</h4>
+                        <p>Expert Monitoring</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- --- HIDDEN IMAGES (Initially Hidden) --- -->
+            
+            <div class="col-12 hidden-gallery" style="display: none;">
+                <div class="row g-3 justify-content-center">
+                    
+                    <!-- 5. Activity / Extra -->
+                    <div class="col-lg-3 col-6">
+                        <div class="life-card">
+                            <img src="images/bh.jpg" alt="Activity" class="life-img">
+                            <div class="life-overlay">
+                                <h4>Recreational Activity</h4>
+                                <p>Joyful Moments</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6. Interior -->
+                    <div class="col-lg-3 col-6">
+                        <div class="life-card">
+                            <img src="images/ch.jpg" alt="Interior" class="life-img">
+                            <div class="life-overlay">
+                                <h4>Reception Area</h4>
+                                <p>Modern Facilities</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 7. Fitness / Gym -->
+                    <div class="col-lg-3 col-6">
+                        <div class="life-card">
+                            <img src="images/of.jpg" alt="Fitness" class="life-img">
+                            <div class="life-overlay">
+                                <h4>Hospital</h4>
+                                <p>Mental Exercise</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="text-center mt-5">
+            <button id="viewMoreLifeBtn" class="btn-sukoon" onclick="toggleLifeGallery()">View More <i class="fa-solid fa-angle-down"></i></button>
+            <button id="viewLessLifeBtn" class="btn-sukoon" onclick="toggleLifeGallery()" style="display: none;">View Less <i class="fa-solid fa-angle-up"></i></button>
+        </div>
+
+    </div>
+</section> <!-- Toggle Script -->
+<script>
+    function toggleLifeGallery() {
+        const hiddenGallery = document.querySelector('.hidden-gallery');
+        const viewMoreBtn = document.getElementById('viewMoreLifeBtn');
+        const viewLessBtn = document.getElementById('viewLessLifeBtn');
+
+        if (hiddenGallery.style.display === "none") {
+            hiddenGallery.style.display = "block"; // Show
+            viewMoreBtn.style.display = "none";
+            viewLessBtn.style.display = "inline-block";
+        } else {
+            hiddenGallery.style.display = "none"; // Hide
+            viewMoreBtn.style.display = "inline-block";
+            viewLessBtn.style.display = "none";
+            
+            // Scroll back slightly
+            document.getElementById('life-at-sukoon').scrollIntoView({ behavior: 'smooth' });
+        }
+    }
+</script>
+
+<!--CEOOOO--> 
+<section class="ceo-section allied-section-glow" id="ceo-message">
+    <div class="container">
+        <div class="row align-items-center ceo-split-row">
+            
+            <!-- LEFT: CEO Message -->
+            <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                <div class="ceo-content">
+                    <span class="section-subtitle">Leadership</span>
+                    <h2 class="section-title mb-4">A Message from Our CEO</h2>
+                    
+                    <div class="quote-box">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="ceo-text">
+                            "At Sakoon Rehabilitation, we believe that recovery is not just about stopping an addiction; it's about building a new life. Our mission is to provide a safe, compassionate, and scientifically backed environment where individuals can heal mentally, physically, and emotionally. We are here to guide you from darkness into light."
+                        </p>
+                    </div>
+
+                    <div class="ceo-signature mt-4">
+                        <h4 class="ceo-name">Mr. Muhammad Imran</h4>
+                        <span class="ceo-role">CEO & Clinical Psychologist</span>
+                        
+                        <!-- Social Link (Optional) -->
+                        <div class="mt-3">
+                            <a href="#" class="social-link"><i class="fa-brands fa-linkedin"></i> Connect</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT: CEO Image -->
+            <div class="col-lg-6 text-center" data-aos="fade-left">
+                <div class="ceo-img-wrapper">
+                    <!-- Apni image ka path lagana -->
+                    <img src="images/ceoooo-removebg-preview.png" style="background: none;" alt="Mr. Imran - CEO" class="ceo-img">
+                    
+                    <!-- Decorative Elements -->
+                    <div class="shape-bg"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA STRIP -->
+<section class="allied-cta-strip" id="contact">
+    <div class="container allied-cta-inner" data-aos="fade-up">
+        <div>
+            <h3>Ready to Start Your Recovery Journey?</h3>
+            <p>Confidential support is available 24/7. Take the first step today.</p>
+        </div>
+        <div class="allied-cta-btns">
+            <a href="https://wa.me/923042403452" class="btn-cta-white" target="_blank"><i class="fa-brands fa-whatsapp me-2"></i> WhatsApp Us</a>
+            <a href="tel:+923099846835" class="btn-cta-outline"><i class="fa-solid fa-phone me-2"></i> Call Now</a>
+        </div>
+    </div>
+</section>
+
+<!--footerrrrrrrrr-->
+<footer class="footer-section">
+    <div class="container">
+        <div class="row">
+            <!-- Column 1: Logo & About -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="footer-logo mb-3">
+                    <img src="images/logoo.png" alt="Sakoon Rehabilitation Logo" style="height: 60px;">
+                </div>
+                <p class="text-white-50">
+                    Sakoon Rehabilitation Center is dedicated to providing compassionate care for addiction recovery and mental health, helping individuals rebuild their lives with dignity and hope.
+                </p>
+                <div class="social-links mt-3">
+                    <a href="https://www.facebook.com/share/16in6jCAmi/?mibextid=wwXIfr" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                    
+                    <a href="https://www.tiktok.com/@sakoonrehab0?_r=1&amp;_t=ZS-91wRI0O2Osa" class="text-white"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h5 class="text-white mb-3">Quick Links</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#team">Our Team</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Contact Info -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h5 class="text-white mb-3">Contact Us</h5>
+                <ul class="list-unstyled text-white-50 contact-info">
+                    <li class="mb-2"><i class="fas fa-phone me-2 text-primary"></i> +92 309 9846835</li>
+                    <li class="mb-2"><i class="fas fa-phone me-2 text-primary"></i> +92 304 2403452</li>
+                    <li class="mb-2"><i class="fas fa-envelope me-2 text-primary"></i> sakoonrehab@gmail.com</li>
+                    <li><i class="fas fa-map-marker-alt me-2 text-primary"></i> New Multan Colony, Services Road House # 26-X, Near Shah Rukn-E-Alam Metro Station, Multan</li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Map -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h5 class="text-white mb-3">Find Us</h5>
+                <div class="footer-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d441430.9295084349!2d71.47356159999998!3d30.1891584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393b36839fb82987%3A0xc2a0878d3f1c3424!2sMetro%20Bus%20Station%2C%20Shah%20Rukne%20Alam!5e0!3m2!1sen!2s!4v1764870898314!5m2!1sen!2s" 
+                        width="100%" 
+                        height="200" 
+                        style="border:0; border-radius: 10px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row mt-4 pt-4 border-top border-secondary">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="text-white-50 mb-0">&copy; 2025 Sakoon Rehabilitation. All Rights Reserved.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <p class="text-white-50 mb-0">Designed by <a href="http://codedclouds.org/"><span class="text-primary">CodedClouds</span></a></p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Scripts -->
+    <script src="../cdn.jsdelivr.net/npm/bootstrap%405.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../unpkg.com/aos%402.3.1/dist/aos.js"></script>
+    <script src="js/allied-polish.js"></script>
+</body>
+</html>
+ 
+ 
+ 
